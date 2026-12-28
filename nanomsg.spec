@@ -1,9 +1,9 @@
-%define major 5
+%define major 7
 %define libname %mklibname nanomsg %{major}
 %define devname %mklibname nanomsg -d
 
 Name: nanomsg
-Version:	1.2.2
+Version:	1.3.0
 Release:	1
 Source0: https://github.com/nanomsg/nanomsg/archive/%{version}.tar.gz
 Summary: Socket library providing several common communication patterns
